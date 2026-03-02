@@ -1,3 +1,11 @@
-# typescript-playground
+<div align="center">
 
-high quality docs https://www.typescriptlang.org/docs/handbook/intro.html
+# Typescript Playground
+
+![Status](https://img.shields.io/badge/Status-Active-green?style=flat-square)
+
+</div>
+
+---
+
+A multi-language learning playground with experiments and exercises.
